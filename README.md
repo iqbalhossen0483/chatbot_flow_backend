@@ -4,8 +4,8 @@
    Run the following command to clone the repository:
 
    ```bash
-   git clone https://github.com/iqbalhossen0483/hr-management-backend.git
-   cd hr-management-backend
+   git clone https://github.com/iqbalhossen0483/chatbot_flow_backend.git
+   cd chatbot_flow_backend
    ```
 
 2. **Install Dependencies**  
@@ -45,11 +45,6 @@
    ```
 
 ## Features
-
-- **User Authentication:** Secure user login and registration.
-- **Role Management:** Manage user roles and permissions.
-- **Employee Management:** Add, update, and delete employee records.
-- **Time Tracking:** Monitor employee work hours.
 
 ## Seed data
 
