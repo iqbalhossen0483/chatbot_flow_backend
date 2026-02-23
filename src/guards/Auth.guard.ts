@@ -7,7 +7,7 @@ import {
 import { ConfigService } from '@nestjs/config';
 import { JwtService } from '@nestjs/jwt';
 import type { Request } from 'express';
-import { JWTPayload } from 'src/type/common';
+import { JWTPayload } from 'src/types/common';
 
 @Injectable()
 export class AuthGuard implements CanActivate {

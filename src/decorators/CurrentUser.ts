@@ -4,7 +4,7 @@ import {
   UnauthorizedException,
 } from '@nestjs/common';
 import { Request } from 'express';
-import { JWTPayload } from 'src/type/common';
+import { JWTPayload } from 'src/types/common';
 
 type AuthRequest = Request & { user: JWTPayload };
 
